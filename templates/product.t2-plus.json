@@ -245,13 +245,23 @@
     "img_with_text_box_simplicity_qrzG6W": {
       "type": "img-with-text-box-simplicity",
       "blocks": {
+        "file_with_text_f9yPAD": {
+          "type": "file_with_text",
+          "settings": {
+            "title": "<p>Langlebigkeit, getestet</p>",
+            "description": "<p>Mit über 20.000 bestandenen Belastungszyklen ist das T2 Plus-Gestell auf jahrelange, intensive Nutzung ausgelegt – Zuverlässigkeit weit über dem Standard.</p>",
+            "file_type": "image",
+            "file_image": "shopify://shop_images/3_94a9120e-1d5e-4abf-bdc5-461cd59e63b7.avif",
+            "video_url": ""
+          }
+        },
         "file_with_text_THJTyK": {
           "type": "file_with_text",
           "settings": {
             "title": "<p>Maximale ergonomische</p>",
             "description": "<p>Höhenverstellung von 660–1300 mm: Passen Sie die Arbeitshöhe millimetergenau an Körpergröße und Sitz-/Stehgewohnheiten an – für rückenschonendes, dynamisches Arbeiten.</p>",
             "file_type": "image",
-            "file_image": "shopify://shop_images/Maidesite_T2_Plus_desk_is_height-adjustable_from_66-130cm.jpg",
+            "file_image": "shopify://shop_images/Maidesite_T2_Plus_height-adjustable_desk_have_two_motors_to_moves_at_25mm_s_b0c177c4-312b-4505-b0b2-d61a7b884313.avif",
             "video_url": ""
           }
         },
@@ -261,7 +271,7 @@
             "title": "<p>Kraftvolles Dual-Motor-System</p>",
             "description": "<p>Dank zwei leistungsstarker Motoren fährt der Tisch extrem schnell und flüsterleise – für ungestörte Konzentration, auch bei Mitbewohnern im Raum.</p>",
             "file_type": "image",
-            "file_image": "shopify://shop_images/Maidesite_T2_Plus_height-adjustable_desk_have_two_motors_to_moves_at_25mm_s.jpg",
+            "file_image": "shopify://shop_images/6_1de3e2d2-f380-4f8f-828d-efccbcb12cad.avif",
             "video_url": ""
           }
         },
@@ -271,17 +281,7 @@
             "title": "<p>Multifunktionale Handsteuerung</p>",
             "description": "<p>Mit 4 Höhenvoreinstellungen, Endanschlägen, Kindersicherung, Erinnerung bei längerem Sitzen und 1-mm-Verstellung – ideal für das Homeoffice und gemeinsam genutzte Arbeitsbereich</p>",
             "file_type": "image",
-            "file_image": "shopify://shop_images/T2_Plus_height-adjustable_desk_comes_with_multi-function_control_panel.jpg",
-            "video_url": ""
-          }
-        },
-        "file_with_text_B39ehq": {
-          "type": "file_with_text",
-          "settings": {
-            "title": "<p>Flexibel</p>",
-            "description": "<p>Der T2 Plus lässt sich von 100 bis 160 cm ausziehen und ist mit den meisten Tischplatten kompatibel – ideal für die Anpassung Ihrer Arbeitsumgebung.</p>",
-            "file_type": "image",
-            "file_image": "shopify://shop_images/Maidesite_T2_Plus_height-adjustable_desk_supports_110-160cm_x_50-80cm_tabletop.jpg",
+            "file_image": "shopify://shop_images/7._200faaf9-6d7e-41d9-ba63-9cf09f8c8b0d.avif",
             "video_url": ""
           }
         },
@@ -291,28 +291,28 @@
             "title": "<p>125 kg Tragkraft</p>",
             "description": "<p>Ob mehrere Monitore oder massive PC‑Gehäuse – volle Flexibilität bei der Schreibtischgestaltung, ganz ohne Sicherheitskompromisse.</p>",
             "file_type": "image",
-            "file_image": "shopify://shop_images/Maidesite_T2_electric_height-adjustable_desk_with_125kg_max_loading_capacity.jpg",
+            "file_image": "shopify://shop_images/4_e7087440-dc0a-4099-bc9f-6b8c21353b67.avif",
             "video_url": ""
           }
         },
-        "file_with_text_f9yPAD": {
+        "file_with_text_B39ehq": {
           "type": "file_with_text",
           "settings": {
-            "title": "<p>Langlebigkeit, getestet</p>",
-            "description": "<p>Mit über 20.000 bestandenen Belastungszyklen ist das T2 Plus-Gestell auf jahrelange, intensive Nutzung ausgelegt – Zuverlässigkeit weit über dem Standard.</p>",
+            "title": "<p>Flexibel</p>",
+            "description": "<p>Der T2 Plus lässt sich von 100 bis 160 cm ausziehen und ist mit den meisten Tischplatten kompatibel – ideal für die Anpassung Ihrer Arbeitsumgebung.</p>",
             "file_type": "image",
-            "file_image": "shopify://shop_images/T2_height_adjustable_desk_with_20000_cycles_loading_tests.jpg",
+            "file_image": "shopify://shop_images/8_a686e715-cf28-42a0-98f2-109598c76cee.avif",
             "video_url": ""
           }
         }
       },
       "block_order": [
+        "file_with_text_f9yPAD",
         "file_with_text_THJTyK",
         "file_with_text_Q8tJKk",
         "file_with_text_JJXCp8",
-        "file_with_text_B39ehq",
         "file_with_text_McHwGa",
-        "file_with_text_f9yPAD"
+        "file_with_text_B39ehq"
       ],
       "name": "file box simplicity",
       "settings": {
