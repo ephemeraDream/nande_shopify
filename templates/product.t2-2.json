@@ -334,7 +334,7 @@
         "video": "shopify://files/videos/[视频2] T2 双拼色：意大利导演 Pier - 横向视频 - 纯音乐制片.mp4",
         "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
         "description": "",
-        "full_width": false,
+        "full_width": true,
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
