@@ -54,7 +54,7 @@
           "settings": {}
         },
         "klarna_on_site_messaging_app_block_JH6nhp": {
-          "type": "shopify://apps/klarna-on-site-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "type": "shopify://apps/klarna-promotional-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
           "settings": {
             "data_key": "credit-promotion-badge",
             "theme": "default",
@@ -211,7 +211,7 @@
             "title": "<p>Flexible Montageausrichtung<br/></p>",
             "description": "<p>Links oder rechts · Flexible Gestaltung · Individuell anpassbar<br/><br/></p>",
             "file_type": "image",
-            "file_image": "shopify://shop_images/889b19ac212eb54a00c7cdd1c8a84694.png",
+            "file_image": "shopify://shop_images/7_fe4914e2-9109-4b64-b19e-95abee6af973.png",
             "video_url": ""
           }
         },
@@ -251,7 +251,7 @@
             "title": "<p>Intelligentes Bedienfeld</p>",
             "description": "<p></p><p>3 Speicherpositionen · USB-Ladefunktion · Automatische Ruhe- und Tastensperre</p>",
             "file_type": "image",
-            "file_image": "shopify://shop_images/ab37a51fb5c4a1f635be59e525a4ce17.png",
+            "file_image": "shopify://shop_images/8_4c1a0ff1-5854-4732-9363-69593c1b16fc.png",
             "video_url": ""
           }
         }
