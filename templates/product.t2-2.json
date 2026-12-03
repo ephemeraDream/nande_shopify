@@ -324,6 +324,22 @@
         "background_color": "rgba(0,0,0,0)"
       }
     },
+    "video_Ap6KTD": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video": "shopify://files/videos/[视频2] T2 双拼色：意大利导演 Pier - 横向视频 - 纯音乐制片.mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
     "img_with_foldtext_RcBrkw": {
       "type": "img-with-foldtext",
       "blocks": {
@@ -838,6 +854,7 @@
     "video_simplicity_zX8daC",
     "video_Dwgr3Q",
     "img_with_text_box_simplicity_qrzG6W",
+    "video_Ap6KTD",
     "img_with_foldtext_RcBrkw",
     "img_with_text_simplicity_R8thEq",
     "img_with_text_simplicity_nJFALq",
