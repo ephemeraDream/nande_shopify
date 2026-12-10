@@ -94,28 +94,8 @@
             "countdown": ""
           }
         },
-        "banner_item_nU4J9a": {
-          "type": "banner_item",
-          "disabled": true,
-          "settings": {
-            "sub_title": "",
-            "title": "",
-            "text": "",
-            "btn_text": "",
-            "link": "",
-            "file_position": "middle_left",
-            "overlay_text_align": "text-start",
-            "transparent_content_color": "#ffffff",
-            "file_type": "image",
-            "video_url": "",
-            "mobile_video_url": "",
-            "show_countdown": false,
-            "countdown": ""
-          }
-        },
         "banner_item_NCLJWQ": {
           "type": "banner_item",
-          "disabled": true,
           "settings": {
             "sub_title": "",
             "title": "<p>Maidesite T4 Pro Plus</p>",
@@ -245,7 +225,6 @@
         "banner_item_n8pcj8",
         "banner_item_DNEMTA",
         "banner_item_Hwgxqf",
-        "banner_item_nU4J9a",
         "banner_item_NCLJWQ",
         "banner_item_e7J8AA",
         "banner_item_QaRfNd",
