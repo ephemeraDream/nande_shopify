@@ -12,6 +12,26 @@
     "banner_8A7fgF": {
       "type": "banner",
       "blocks": {
+        "banner_item_BMbBJ8": {
+          "type": "banner_item",
+          "settings": {
+            "sub_title": "<p>Bis zu 25 % Rabatt – nur für kurze Zeit!</p>",
+            "title": "<p>Die Maidesite Weihnachtsdeals sind da!</p>",
+            "text": "",
+            "btn_text": "WEIHNACHTSDEALS  ENTDECKEN →",
+            "link": "shopify://pages/deal",
+            "file_position": "middle_left",
+            "overlay_text_align": "text-start",
+            "transparent_content_color": "#ffffff",
+            "file_type": "image",
+            "file_image": "shopify://shop_images/Maidesite_Height_adjustable_desk_Christmas_promotion_banner_PC_1920-800.jpg",
+            "file_image_pe": "shopify://shop_images/Maidesite_Height_adjustable_desk_Christmas_promotion_banner_for_smartphone_2000-2520.jpg",
+            "video_url": "",
+            "mobile_video_url": "",
+            "show_countdown": false,
+            "countdown": ""
+          }
+        },
         "banner_item_YeGdVw": {
           "type": "banner_item",
           "disabled": true,
@@ -75,6 +95,7 @@
         },
         "banner_item_NCLJWQ": {
           "type": "banner_item",
+          "disabled": true,
           "settings": {
             "sub_title": "",
             "title": "<p>Maidesite T4 Pro Plus</p>",
@@ -221,6 +242,7 @@
         }
       },
       "block_order": [
+        "banner_item_BMbBJ8",
         "banner_item_YeGdVw",
         "banner_item_n8pcj8",
         "banner_item_DNEMTA",
