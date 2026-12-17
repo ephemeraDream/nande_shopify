@@ -32,27 +32,6 @@
             "countdown": ""
           }
         },
-        "banner_item_YeGdVw": {
-          "type": "banner_item",
-          "disabled": true,
-          "settings": {
-            "sub_title": "",
-            "title": "",
-            "text": "",
-            "btn_text": "Jetzt bestellen",
-            "link": "shopify://collections/hohenverstellbarer-schreibtisch-der-premium-serie",
-            "file_position": "bottom_center",
-            "overlay_text_align": "text-start",
-            "transparent_content_color": "#ffffff",
-            "file_type": "image",
-            "file_image": "shopify://shop_images/2_04bf17e9-a658-4de9-8d36-90343cf7b5d7.png",
-            "file_image_pe": "shopify://shop_images/1_7442d227-c8e1-4d54-a9f9-840dc26e49cd.png",
-            "video_url": "",
-            "mobile_video_url": "",
-            "show_countdown": false,
-            "countdown": ""
-          }
-        },
         "banner_item_n8pcj8": {
           "type": "banner_item",
           "settings": {
@@ -73,6 +52,26 @@
             "countdown": ""
           }
         },
+        "banner_item_dAaWHi": {
+          "type": "banner_item",
+          "settings": {
+            "sub_title": "",
+            "title": "",
+            "text": "",
+            "btn_text": "",
+            "link": "shopify://collections/neues-selbst-entwickeltes-set",
+            "file_position": "middle_left",
+            "overlay_text_align": "text-start",
+            "transparent_content_color": "#ffffff",
+            "file_type": "image",
+            "file_image": "shopify://shop_images/DE_afac86a2-8825-4990-a4f3-63f2febaf0ef.png",
+            "file_image_pe": "shopify://shop_images/DE_2a4c30b8-d573-4e06-9352-eb14f52b4246.png",
+            "video_url": "",
+            "mobile_video_url": "",
+            "show_countdown": false,
+            "countdown": ""
+          }
+        },
         "banner_item_DNEMTA": {
           "type": "banner_item",
           "settings": {
@@ -87,6 +86,27 @@
             "file_type": "image",
             "file_image": "shopify://shop_images/G01-1.png",
             "file_image_pe": "shopify://shop_images/G02-2.png",
+            "video_url": "",
+            "mobile_video_url": "",
+            "show_countdown": false,
+            "countdown": ""
+          }
+        },
+        "banner_item_YeGdVw": {
+          "type": "banner_item",
+          "disabled": true,
+          "settings": {
+            "sub_title": "",
+            "title": "",
+            "text": "",
+            "btn_text": "Jetzt bestellen",
+            "link": "shopify://collections/hohenverstellbarer-schreibtisch-der-premium-serie",
+            "file_position": "bottom_center",
+            "overlay_text_align": "text-start",
+            "transparent_content_color": "#ffffff",
+            "file_type": "image",
+            "file_image": "shopify://shop_images/2_04bf17e9-a658-4de9-8d36-90343cf7b5d7.png",
+            "file_image_pe": "shopify://shop_images/1_7442d227-c8e1-4d54-a9f9-840dc26e49cd.png",
             "video_url": "",
             "mobile_video_url": "",
             "show_countdown": false,
@@ -243,9 +263,10 @@
       },
       "block_order": [
         "banner_item_BMbBJ8",
-        "banner_item_YeGdVw",
         "banner_item_n8pcj8",
+        "banner_item_dAaWHi",
         "banner_item_DNEMTA",
+        "banner_item_YeGdVw",
         "banner_item_NCLJWQ",
         "banner_item_Hwgxqf",
         "banner_item_e7J8AA",
