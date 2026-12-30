@@ -32,26 +32,6 @@
             "countdown": ""
           }
         },
-        "banner_item_n8pcj8": {
-          "type": "banner_item",
-          "settings": {
-            "sub_title": "",
-            "title": "",
-            "text": "",
-            "btn_text": "Jetzt bestellen",
-            "link": "shopify://products/maidesite-arborlift-elektrisch-hohenverstellbarer-schreibtisch-120x60-140x70cm",
-            "file_position": "bottom_center",
-            "overlay_text_align": "text-center",
-            "transparent_content_color": "#ffffff",
-            "file_type": "image",
-            "file_image": "shopify://shop_images/G02-1.png",
-            "file_image_pe": "shopify://shop_images/G02-2-1.png",
-            "video_url": "",
-            "mobile_video_url": "",
-            "show_countdown": false,
-            "countdown": ""
-          }
-        },
         "banner_item_dAaWHi": {
           "type": "banner_item",
           "settings": {
@@ -66,6 +46,26 @@
             "file_type": "image",
             "file_image": "shopify://shop_images/DE_584a5d98-5d76-4259-ae0c-d9804694016e.png",
             "file_image_pe": "shopify://shop_images/DE_89822b4f-ef08-498d-8182-41e14244e11a.png",
+            "video_url": "",
+            "mobile_video_url": "",
+            "show_countdown": false,
+            "countdown": ""
+          }
+        },
+        "banner_item_n8pcj8": {
+          "type": "banner_item",
+          "settings": {
+            "sub_title": "",
+            "title": "",
+            "text": "",
+            "btn_text": "Jetzt bestellen",
+            "link": "shopify://products/maidesite-arborlift-elektrisch-hohenverstellbarer-schreibtisch-120x60-140x70cm",
+            "file_position": "bottom_center",
+            "overlay_text_align": "text-center",
+            "transparent_content_color": "#ffffff",
+            "file_type": "image",
+            "file_image": "shopify://shop_images/G02-1.png",
+            "file_image_pe": "shopify://shop_images/G02-2-1.png",
             "video_url": "",
             "mobile_video_url": "",
             "show_countdown": false,
@@ -263,8 +263,8 @@
       },
       "block_order": [
         "banner_item_BMbBJ8",
-        "banner_item_n8pcj8",
         "banner_item_dAaWHi",
+        "banner_item_n8pcj8",
         "banner_item_DNEMTA",
         "banner_item_YeGdVw",
         "banner_item_NCLJWQ",
